@@ -1,0 +1,202 @@
+.nav {
+    display: flex;
+    justify-content: flex-end;
+    background: linear-gradient(90deg,rgba(60, 255, 0, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(48, 190, 255, 1) 100%);
+    padding: 20px;
+}
+
+.item {
+    margin-right: 15px;
+    text-decoration: none;
+    color: white;
+}
+
+.item:hover {
+    padding: 5px;
+    transition-duration: 3s;
+    background: linear-gradient(0deg,rgba(34, 193, 195, 1) 0%, rgba(253, 187, 45, 1) 100%);
+}
+
+.start {
+    margin-right: auto;
+}
+
+body {
+    background-image: url("Present.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: white;
+}
+
+.section > h2 {
+    background: linear-gradient(90deg,rgba(60, 31, 207, 1) 0%, rgba(38, 210, 210, 1) 75%);
+    border-radius: 3px;
+}
+
+#img1 {
+    border-radius: 10px;
+    border: 3px cyan solid;
+}
+
+#img2 {
+    border-radius: 10px;
+    border: 3px red dashed;
+}
+
+#img3 {
+    border-radius: 10px;
+    border: 3px yellow dotted;
+}
+
+#img4 {
+    border-radius: 10px;
+    border: 3px #A200FF solid;
+}
+
+#Story > p {
+    background: linear-gradient(90deg,rgba(0, 255, 242, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(255, 229, 0, 1) 100%);
+}
+
+.parent-img {
+    display: flex;
+    justify-content: space-around;
+}
+
+p {
+    font-family: fantasy , jokeman;
+}
+
+h1 {
+    text-align: center;
+}
+
+#img5 {
+    border: 3px red solid;
+    border-radius: 10px;
+}
+
+#img6 {
+    border: 3px greenyellow solid;
+    border-radius: 10px;
+}
+
+#img7 {
+    border: 3px gold solid;
+    border-radius: 10px;
+}
+
+.parent-img1 {
+    display: flex;
+    flex-direction: column;
+}
+
+.btn {
+    font-size: 20px;
+    background-color: cyan;
+    border: rgb(255, 255, 255) 3px solid;
+    border-radius: 20px;
+    padding: 30px;
+    padding-left: 100px;
+    padding-right: 100px;
+    margin-left: 30px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: aquamarine;
+}
+
+h2 {
+    text-align: center;
+}
+
+#reindeer-body {
+    background: linear-gradient(90deg,rgba(0, 255, 247, 1) 0%, rgba(0, 255, 106, 1) 50%, rgba(255, 255, 0, 1) 100%);
+}
+
+#form {
+    font-size: 15px;
+    color: black;
+}
+
+#game1-img {
+    border-radius: 10px;
+    border: royalblue 3px dashed;
+}
+
+#northpole-body {
+    background: linear-gradient(90deg,rgba(30, 0, 255, 1) 0%, rgba(144, 0, 255, 1) 50%, rgba(255, 64, 64, 1) 100%);
+}
+
+#game2-img {
+    border-radius: 10px;
+    border: 4px dotted teal;
+}
+
+#elves-body {
+    background: linear-gradient(90deg,rgba(255, 119, 0, 1) 0%, rgba(128, 255, 0, 1) 52%, rgba(0, 183, 255, 1) 100%);
+}
+
+#game3-img {
+    border-radius: 10px;
+    border: 3px solid gold;
+}
+
+#arrow {
+    margin-left: 85%;
+    border-radius: 15px;
+}
+
+#vid {
+    display: flex;
+    justify-content: space-around;
+}
+
+#myVideo {
+    width: 400px;
+    border-radius: 15px;
+    border: 3px cyan solid;
+}
+
+@media all and (max-width: 800px) {
+    #img1, #img2, #img3, #img4 {
+        width: 180px;
+    }
+
+    #img5, #img6, #img7 {
+        width: 200px;
+    }
+
+    .btn {
+        padding-left: 50px;
+        padding-right: 50px;
+        margin-left: 30px;
+    }
+
+    form {
+        font-size: 20px;
+    }
+
+    #vid {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+@media all and (max-width: 800px) {
+    .parent-img {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+
+    #arrow {
+        margin-left: 70%;
+    }
+
+    #vid {
+        display: flex;
+        flex-direction: column;
+    }
+}
